@@ -1,18 +1,19 @@
-Welcome to the Shooting_Impossible wiki!
+### Welcome to the Shooting_Impossible wiki!
 
 
 About the Game:-
 
 It's a fantastic shooting game, written purely in C language. There is a laser cannon that emits a red laser beam to destroy any object. There is a moving ball to be shot when it comes inside the target box. After every 3 successful hits, the ball's speed will get increased a little bit. After a few speed increments, it will become almost impossible to shoot the ball and this is why the name of this game is Shooting_Impossible.
 ****
-There are 5 phases in the game which are listed below with their respective snapshot links: 
+There are 5 major phases in the game which are listed below with their respective snapshot links: 
 
-1. Letting the player know about the game rules by instruction-screen which includes the following things :
-  1.a) How to play.
-  1.b) Scoring mechanism.
-  1.c) How to quit the game anytime.
+1. Letting the player know about the game rules by instruction-screen which includes the following things:
+
+* How to play.
+* Scoring mechanism.
+* How to quit the game anytime.
   snapshot of instruction screen: https://drive.google.com/open?id=1I5Vt0tMaejfcxWtdilVY_W-SSMTSBmlz
-  snapshot of a normal phase: https://drive.google.com/open?id=1_fYvzzxIF08-pf2X4SjS_AsO7ptHt9Pb
+  snapshot of a normal instance of the game: https://drive.google.com/open?id=1_fYvzzxIF08-pf2X4SjS_AsO7ptHt9Pb
 
 2. A successful hit: When the ball comes inside the target box, the user has to press the 'H' button to hit the ball with the laser beam and 1 point will be given to the player and the score will be incremented by 1.
   snapshot link: https://drive.google.com/open?id=1jXpL9xVkKGz2YrHeMwAZdeAoa534oWJ4
